@@ -1,6 +1,6 @@
 {
-  "version": "1.9.2",
-  "url": "https://raw.githubusercontent.com/waouwii/soct-monitor-releases/main/versions/v1.9.2/SOCTMonitor.exe",
-  "sha256": "1b3058e0a2bc705f6a06a7f9759fa96b921bb655cef587e6ad91c7fbd96f3475",
+  "version": "1.9.3",
+  "url": "https://raw.githubusercontent.com/waouwii/soct-monitor-releases/main/versions/v1.9.3/SOCTMonitor.exe",
+  "sha256": "67c4970437bbdf2c14549c0f30d4d2fd5dd9e3be083d82d3a8379b5b26db5c35",
   "date": "2026-12-18"
 }
